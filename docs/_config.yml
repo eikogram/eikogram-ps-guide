@@ -7,7 +7,7 @@ baseurl: "/postscript-guide"
 url: "https://www.claricle.org"
 
 # Repository
-repository: eikogram/eikogram-postscript-guide
+repository: eikogram/eikogram-ps-guide
 
 # Theme configuration
 theme: just-the-docs
@@ -50,9 +50,9 @@ nav_fold: true
 # External links
 aux_links:
   "Source":
-    - "https://github.com/eikogram/eikogram-postscript-guide"
+    - "https://github.com/eikogram/eikogram-ps-guide"
   "Report Issues":
-    - "https://github.com/eikogram/eikogram-postscript-guide/issues"
+    - "https://github.com/eikogram/eikogram-ps-guide/issues"
   "Adobe PostScript Language Reference Manual":
     - "https://www.adobe.com/jp/print/postscript/pdfs/PLRM.pdf"
 
@@ -66,7 +66,7 @@ back_to_top_text: "Back to top"
 heading_anchors: true
 
 # Footer
-footer_content: "Copyright &copy; 2025 Ribose. PostScript is a trademark of Adobe. Distributed under the <a href=\"https://github.com/eikogram/eikogram-postscript-guide/blob/main/LICENSE\">MIT License</a>."
+footer_content: "Copyright &copy; 2025 Ribose. PostScript is a trademark of Adobe. Distributed under the <a href=\"https://github.com/eikogram/eikogram-ps-guide/blob/main/LICENSE\">MIT License</a>."
 
 # Collections
 collections:

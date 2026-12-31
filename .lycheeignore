@@ -38,7 +38,7 @@ file:///path/to/
 
 # GitHub URLs for this repository (will be checked differently)
 # Exclude to avoid checking during development
-# https://github.com/eikogram/eikogram-postscript-guide
+# https://github.com/eikogram/eikogram-ps-guide
 
 # Template/placeholder patterns in examples
 PLACEHOLDER

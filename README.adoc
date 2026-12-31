@@ -1,7 +1,7 @@
 = PostScript Language Guide
 
-image:https://img.shields.io/github/license/eikogram/eikogram-postscript-guide.svg[License]
-image:https://img.shields.io/github/actions/workflow/status/eikogram/eikogram-postscript-guide/pages.yml?branch=main[Build Status]
+image:https://img.shields.io/github/license/eikogram/eikogram-ps-guide.svg[License]
+image:https://img.shields.io/github/actions/workflow/status/eikogram/eikogram-ps-guide/pages.yml?branch=main[Build Status]
 
 == Purpose
 
@@ -46,7 +46,7 @@ Clone the repository:
 
 [source,bash]
 ----
-git clone https://github.com/eikogram/eikogram-postscript-guide.git
+git clone https://github.com/eikogram/eikogram-ps-guide.git
 cd postscript-guide
 ----
 
@@ -219,7 +219,7 @@ Reference Guide.
 [[reporting-issues]]
 === Reporting issues
 
-* Use the https://github.com/eikogram/eikogram-postscript-guide/issues[GitHub Issues]
+* Use the https://github.com/eikogram/eikogram-ps-guide/issues[GitHub Issues]
   page
 * Provide clear descriptions of errors or missing content
 * Include specific examples when possible
@@ -291,6 +291,6 @@ for details.
 
 Documentation:: https://claricle.github.io/postscript-guide/
 
-Issues:: https://github.com/eikogram/eikogram-postscript-guide/issues
+Issues:: https://github.com/eikogram/eikogram-ps-guide/issues
 
-Discussions:: https://github.com/eikogram/eikogram-postscript-guide/discussions
+Discussions:: https://github.com/eikogram/eikogram-ps-guide/discussions
